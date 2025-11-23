@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+#container {
+    position: relative;
+    max-width: 640px; /* Batasi lebar container */
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#videoElement, #detectionCanvas {
+    width: 100%;
+    height: auto;
+    border: 3px solid #333;
+    border-radius: 8px;
+    display: block;
+}
+
+#detectionCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+h1 {
+    color: #007bff;
+}
+
+#status {
+    margin: 10px 0;
+    font-weight: bold;
+    color: #dc3545;
+}
